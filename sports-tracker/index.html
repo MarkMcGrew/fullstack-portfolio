@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Sports Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scoreboard-container">
+    <h1>Live Sports Scoreboard</h1>
+
+    <div class="league-tabs">
+      <button class="tab-btn active" data-sport="football" data-league="nfl">NFL</button>
+      <button class="tab-btn" data-sport="hockey" data-league="nhl">NHL</button>
+      <button class="tab-btn" data-sport="basketball" data-league="nba">NBA</button>
+      <button class="tab-btn" data-sport="baseball" data-league="mlb">MLB</button>
+      <button id="refresh-btn">Refresh</button>
+    </div>
+
+    <p id="status-msg">Loading live scoreboard...</p>
+
+    <div class="games-grid" id="games-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
