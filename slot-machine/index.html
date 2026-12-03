@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Slot Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="machine">
+    <h1>Lucky 7 Slot Machine</h1>
+
+    <div class="stats">
+      <p>Credits: <span id="credits">100</span></p>
+      <p>Bet: <span id="bet-amount">5</span></p>
+    </div>
+
+    <div class="reels">
+      <div class="reel" id="reel1">🍒</div>
+      <div class="reel" id="reel2">🍋</div>
+      <div class="reel" id="reel3">7️⃣</div>
+    </div>
+
+    <p id="message">Press SPIN to play!</p>
+
+    <div class="controls">
+      <button id="spin-btn">SPIN</button>
+      <button id="reset-btn">Reset Credits</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
