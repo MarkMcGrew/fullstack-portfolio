@@ -2,15 +2,13 @@
 
 Welcome to my software development portfolio. I am a Computer Software Technology student focused on building practical, end-to-end web applications that solve real-world problems—combining clean frontend interfaces with secure, database-backed backend logic.
 
-Technical Skills
+**Technical Skills**
 
-• Languages: PHP, JavaScript (ES6+), SQL, Python, HTML5, CSS3
-• Databases & Servers: MySQL / MariaDB, SQLite, Apache, XAMPP, Relational Database Design
-• Systems & Networking: Windows Server (Hyper-V), Linux (Ubuntu), VirtualBox VMs, Active Directory, SMB/NTFS Permissions, PowerShell
-• Data & Analytics: Power BI, Tableau, SQL Reporting
-• Security & Best Practices: Prepared SQL Statements (mysqli), Password/PIN Hashing (password_hash), XSS Prevention (htmlspecialchars), Environment Configuration
-
----
+**Languages:** PHP, JavaScript (ES6+), SQL, Python, HTML5, CSS3
+**Databases & Servers:** MySQL / MariaDB, SQLite, Apache, XAMPP, Relational Database Design
+**Systems & Networking:** Windows Server (Hyper-V), Linux (Ubuntu), VirtualBox VMs, Active Directory, SMB/NTFS Permissions, PowerShell
+**Data & Analytics:** Power BI, Tableau, SQL Reporting
+**Security & Best Practices:** Prepared SQL Statements (mysqli), Password/PIN Hashing (password_hash), XSS Prevention (htmlspecialchars), Environment Configuration
 
 ## Featured Projects
 
