@@ -25,3 +25,7 @@ An interactive academic tracking dashboard built to manage coursework, calculate
 
 ## Running Projects Locally
 Each project folder includes a ready-to-import `.sql` setup script pre-loaded with safe demo data and step-by-step instructions in its own `README.md`.
+
+## 🛠️ Systems Administration & Networking Lab Notes
+
+* [Windows 11 SMB Authentication & Recursive NTFS Inheritance Troubleshooting](LAB_NOTES.md)
