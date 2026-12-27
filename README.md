@@ -1,4 +1,4 @@
-- **Highlights:** Dynamic PNG QR code generation (`phpqrcode` & GD Library), read-only public triage screen, PIN-protected profile editing, and a `@media print` credit-card-sized emergency wallet card.
+[- **Highlights:** Dynamic PNG QR code generation (`phpqrcode` & GD Library), read-only public triage screen, PIN-protected profile editing, and a `@media print` credit-card-sized emergency wallet card.
 - **Tech Stack:** PHP, MySQL, HTML5, CSS3, JavaScript
 
 - ### 2. [GPA & Degree Progress Tracker](./gpa-tracker)
@@ -14,3 +14,4 @@ Each project folder includes a ready-to-import `.sql` setup script pre-loaded wi
 - ## 🛠️ Systems Administration & Networking Lab Notes
 
 - * [Windows 11 SMB Authentication & Recursive NTFS Inheritance Troubleshooting](LAB_NOTES.md)
+](https://github.com/MarkMcGrew/fullstack-portfolio)
